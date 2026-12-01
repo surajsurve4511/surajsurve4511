@@ -58,7 +58,7 @@ suraj@architect:~$ cat /etc/profile
 <tr>
 <td colspan="2" align="center">
 
-🏆 **Mentor Recognition Award** (R.I.D.E. 2026, MIT-WPU) · 🎓 **Trainer, ROBONOVA 2026** (Persistent Systems) · 🚀 **VP, NEURA MMCOE** (100+ members)
+🏆 **Mentor Recognition Award** (R.I.D.E. 2026, MIT-WPU) · 🎓 **Trainer, ROBONOVA 2026** (Persistent Foundation, at Persistent Systems Hinjawadi) · 🚀 **VP, NEURA MMCOE** (100+ members)
 
 </td>
 </tr>
