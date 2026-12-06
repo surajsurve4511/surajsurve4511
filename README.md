@@ -44,21 +44,21 @@ suraj@architect:~$ cat /etc/profile
 <tr>
 <td width="50%">
 
-🤖 **Physical AI Engineer** @ **M CAD Solutions**
-> Architecting **MANAS Humanoid Robot** — ROS2 + Isaac Sim + Qwen 4B LLM cognitive stack. Building 6-DOF robotic arms with NL Brain Nodes & AWS IoT telemetry.
+🚀 **Junior AI Engineer Intern** @ **GenAI Protos** *(Remote · Nov 2026 – Present)*
+> Building production AI and Data Engineering solutions as a full-time remote Junior AI Engineer Intern.
 
 </td>
 <td width="50%">
 
-🌱 **AI Engineer** @ **FMCIII Pune (GrowBox)**
-> FastAPI + Supabase microservices for a 498+ plant species database. AI inference pipelines for plant identification & disease diagnosis. **1K+ live users.**
+🤖 **Physical AI Engineer Intern** @ **M CAD Solutions** *(Jan 2026 – Nov 2026)*
+> Architected **MANAS Humanoid Robot** — ROS2 + Isaac Sim + Qwen 4B LLM cognitive stack. Built 6-DOF robotic arms with NL Brain Nodes & AWS IoT telemetry.
 
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
 
-🏆 **Mentor Recognition Award** (R.I.D.E. 2026, MIT-WPU) · 🎓 **Trainer, ROBONOVA 2026** (Persistent Foundation, at Persistent Systems Hinjawadi) · 🚀 **VP, NEURA MMCOE** (100+ members)
+🌱 **AI Engineer Intern** @ **FMCIII Pune (GrowBox)** *(Dec 2025 – May 2026)* · 🏆 **Mentor Recognition Award** (R.I.D.E. 2026, MIT-WPU) · 🎓 **Trainer, ROBONOVA 2026** (Persistent Foundation) · 🚀 **VP, NEURA MMCOE** (100+ members)
 
 </td>
 </tr>
