@@ -28,7 +28,7 @@
 suraj@architect:~$ cat /etc/profile
 ```
 
-> **Final Year B.Tech AI & DS** @ MMCOE Pune (Grade A) · **GATE DA Qualified** · **Open Source Contributor** · 📍 Pune, India
+> **Final Year B.Tech AI & DS** @ MMCOE Pune (Grade A) · **GATE DA Qualified** · **Open Source Contributor** · [ORCID](https://orcid.org/0009-0003-8739-9404) · 📍 Pune, India
 >
 > I don't just study AI — I **deploy** it and **open-source** it. My work spans the full stack of intelligent systems: from servo-level
 > embedded firmware on physical robotic arms, to cloud-scale IoT infrastructure on AWS, to production mobile
